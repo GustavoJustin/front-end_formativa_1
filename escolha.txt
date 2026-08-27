@@ -1,0 +1,5 @@
+O que mudou?
+    R= Mudou um pouco o tamanho das letras, se eu não tiver feito algo errado, eu acredito que o que mudou foi que o arquivo com tailwind ficou mais delicado e original, ja que com o bootstrap você segue um padrão sem muita liberdade
+
+O que ficou igual?
+    As cores do site, os cards, o estilo dos cards e os espaçamentos da página
